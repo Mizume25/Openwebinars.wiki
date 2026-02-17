@@ -103,7 +103,7 @@ starTimeOutbtn.addEventListener("click", function () {
 
 });
 ````
-## Deserialización de JSON - [Act 4](https://gnivicelaportafolio.rf.gd/Basicas/Act4/Act4.html
+## Deserialización de JSON - [Act 4](https://gnivicelaportafolio.rf.gd/Basicas/Act4/Act4.html)
 * Implementación de throw new Error
 * Implementación de fetch()
 * Renderizado web dinámico y pequeño 
