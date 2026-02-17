@@ -1,7 +1,7 @@
 ## Gestoria Inteligente [Act1](https://gnivicelaportafolio.rf.gd/Avanzadas/Gestoria/InstitutoWeb.html)
 
 #### Modularización del Código -  La novedad más importante es la división del programa en archivos independientes mediante Módulos de JavaScript (ES Modules). Esto permite aplicar el Principio de Responsabilidad Única (SRP):
-api.js (Capa de Datos): Se encarga exclusivamente de la comunicación externa (Fetch API) y la conversión de datos JSON.
+* api.js (Capa de Datos): Se encarga exclusivamente de la comunicación externa (Fetch API) y la conversión de datos JSON.
 
 * service.js (Capa de Lógica/Negocio): Contiene las funciones "puras" de filtrado, ordenación, cálculos de promedios y procesamiento de datos. No toca el DOM, solo procesa información.
 
