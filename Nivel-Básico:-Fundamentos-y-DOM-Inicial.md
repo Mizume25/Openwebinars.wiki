@@ -33,7 +33,10 @@ Hasta el momento solo uso de funciones anónimas.
 
 ## Operaciones varias - [Act 3](https://gnivicelaportafolio.rf.gd/Basicas/Act3/Act3.html)
 *Modificación completa de varias inputs HTML: buttons, inputs, selects/options
-*Implementación de funciones convencionales + actualización a tiempo real de variables
+*Implementación de funciones convencionales + actualización a tiempo real de variables`
+*Conversiones de tipado, estructuras de control, metodo de alert
+
+
 ````
 // Evento click del botón calcular
 calculateBtn.addEventListener("click", function() {
@@ -60,7 +63,45 @@ calculateBtn.addEventListener("click", function() {
     // 6. Mostrar resultado
     showResult(result);
 });
+-------------------
+starTimeOutbtn.addEventListener("click", function () {
+    
+    // 1. OBTENER el tiempo del input (esto te faltaba)
+    let time = Number(timeingImput.value);
+    
+    // 2. Validar
+    if (time <= 0) {
+        alert("Ingresa un tiempo válido");
+        return;
+    }
+    
+    // 3. Guardar el intervalo en una variable GLOBAL para poder pararlo
+    if (window.miIntervalo) {
+        clearInterval(window.miIntervalo); // Parar cualquier temporizador previo
+    }
+    
+    // 4. Iniciar el temporizador
+    window.miIntervalo = setInterval(function() {
+        // Calcular minutos y segundos actuales
+        let minutos = Math.floor(time / 60);
+        let segundos = time % 60;
+        
+        // Mostrar
+        DisplayTime.textContent = `${minutos}:${segundos.toString().padStart(2, '0')}`;
+        
+        // Reducir tiempo
+        time--;
+        
+        // Detener cuando llegue a 0
+        if (time < 0) {
+            clearInterval(window.miIntervalo);
+            DisplayTime.textContent = "00:00";
+            DisplayTime.style.color = "red";
+            alert("¡TIEMPO!");
+        }
+    }, 100);
 
+});
 ````
 
 
