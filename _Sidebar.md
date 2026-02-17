@@ -1,8 +1,8 @@
 ### Introducción
-* [Introduccion](Introduccion)
+* [Introduccion](#Introduccion)
 
 ### Fundamentos de JavaScript (Básico)
-* [🟢 Lógica y Sintaxis](Interruptor Web - Act 1)
+* [🟢 Lógica y Sintaxis](#Interruptor Web - Act 1)
 * [🔵 Manipulación del DOM](02.-Manipulacion-del-DOM)
 * [🟡 Eventos y Temporizadores](05.-Temporizadores)
 
