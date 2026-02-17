@@ -7,3 +7,8 @@
 * Búsqueda y Filtrado	`.find(), .filter(), .some()`
 * Inyección de UI	`innerHTML con Template Literals (`)`
 * Formateo de Datos	`toFixed(2) para precios monetarios`
+## Gestor de Ropa Inteligente [Act4](https://gnivicelaportafolio.rf.gd/Intermedio/Act4/Act4.html)
+* Normalización de Datos `flat(), Object.values()`
+* Control de Rendimiento `performance.now()`
+* Inyección Eficiente	 `Array Mapping + Join`
+* Eventos de Carga	 `DOMContentLoaded`
