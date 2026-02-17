@@ -34,8 +34,8 @@ Hasta el momento solo uso de funciones anónimas.
 ## Operaciones varias - [Act 3](https://gnivicelaportafolio.rf.gd/Basicas/Act3/Act3.html)
 *Modificación completa de varias inputs HTML: buttons, inputs, selects/options
 *Implementación de funciones convencionales + actualización a tiempo real de variables`
-*Conversiones de tipado, estructuras de control, metodo de alert
-
+* Conversiones de tipado, estructuras de control, método de alert
+* Métodos de temporización
 
 ````
 // Evento click del botón calcular
@@ -103,6 +103,35 @@ starTimeOutbtn.addEventListener("click", function () {
 
 });
 ````
+## Deserialización de JSON - [Act 4](https://gnivicelaportafolio.rf.gd/Basicas/Act4/Act4.html
+* Implementación de throw new Error
+* Implementación de fetch()
+* Renderizado web dinámico y pequeño 
+````
+fetch("Act4.json")
+.then(answer => {
+    if (!answer.ok) throw new Error('Error al cargar JSON') 
+    return answer.json();
+})
+.then(data => {
+    list = data;
+    let html = ``;
+    data.forEach(item => {
+        html += `<li data-id="${item.id}">${item.id}. ${item.tarea}</li>`;
+    });
 
+    displayTask.innerHTML = html;
 
+}).catch(err => {
+    console.log("ERROR",err);
+});
+````
+## Cards - [Act 5](https://gnivicelaportafolio.rf.gd/Basicas/Act5/Act5.html)
+*Construcción de cards estáticos 
+*Manipulación de Select 
+
+## San Valentin- [Extra](https://gnivicelaportafolio.rf.gd/Basicas/Extra/Invitacion.html)
+* Implementación de onmouseenter
+* Array recorrido modular 
+* Implementación de función autoinvocada.
 
