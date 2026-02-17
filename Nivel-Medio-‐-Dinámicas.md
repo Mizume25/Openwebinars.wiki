@@ -12,3 +12,7 @@
 * Control de Rendimiento `performance.now()`
 * Inyección Eficiente	 `Array Mapping + Join`
 * Eventos de Carga	 `DOMContentLoaded`
+## Gestor de Alimento Inteligente V2 [Act4](https://gnivicelaportafolio.rf.gd/Intermedio/Act4/Act4.html)
+* Normalización de Datos Uso de Object.values(data) para convertir estructuras complejas de JSON en arrays iterables.
+* Template Literals Avanzados - Uso de operadores ternarios dentro del HTML inyectado para mostrar/ocultar etiquetas de "Oferta".
+* Manejo de UI "Empty State"- Validación de client.length == 0 para mostrar mensajes amigables cuando el carrito está vacío.
