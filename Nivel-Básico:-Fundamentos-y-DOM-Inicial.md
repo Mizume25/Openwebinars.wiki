@@ -127,8 +127,8 @@ fetch("Act4.json")
 });
 ````
 ## Cards - [Act 5](https://gnivicelaportafolio.rf.gd/Basicas/Act5/Act5.html)
-*Construcción de cards estáticos 
-*Manipulación de Select 
+* Construcción de cards estáticos 
+* Manipulación de Select 
 
 ## San Valentin- [Extra](https://gnivicelaportafolio.rf.gd/Basicas/Extra/Invitacion.html)
 * Implementación de onmouseenter
