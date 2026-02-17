@@ -4,8 +4,8 @@
 La estructura de JavaScript más sencilla posible. 
 
 ```
-//Selección de elementos del DOM
-const btn = document.getElementById("theme-toggle");
+
+const btn = document.getElementById("theme-toggle"); //Selección de elementos del DOM
 const body = document.querySelector("body");
 
 //Modificación
