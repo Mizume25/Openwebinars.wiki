@@ -26,3 +26,7 @@ Podría decirse que aquí desarrollo todo mi aprendizaje en relación a un lengu
 * `addEventListener()` 
 * `NodeList` 
 * `HTMLCollection` 
+### Funciones puestas en práctica por propia cuenta y aprendidas de manera autodidactica
+* `array Functions = () =>` / `fetch()` / `await/async functions` / `throws Exceptions`
+* `.filter()` / `.map()` / `.some()`, / `.sort()` / 
+* Modularización del código: Single Responsibility Principle o SRP: Implementación de `Ùi` / `api` / `main` / `Service` como módulos de código independientes.
