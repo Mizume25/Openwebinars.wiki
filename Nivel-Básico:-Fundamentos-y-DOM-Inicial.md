@@ -23,3 +23,13 @@ btn.addEventListener('click',function () {
     }
 });
 ```
+
+- Modificación de Contenido
+- Actualización de estilos
+
+## Interruptor Web - [Act 2](https://gnivicelaportafolio.rf.gd/Basicas/Act2/Act2.html)
+Manejo de un array y su recorrido mediante la función Math.floor + Math.random. y actualización del contenido
+Hasta el momento solo uso de funciones anónimas.
+
+
+
